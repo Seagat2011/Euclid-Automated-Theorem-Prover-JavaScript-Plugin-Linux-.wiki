@@ -1,7 +1,7 @@
 Welcome to the Euclid-Automated-Theorem-Prover-JavaScript-Plugin- wiki!  
 
 Euclid is separated into two (2) tools:  
-(1) A Natural Language Processor / Formal Logic & Reasoning Engine  
+(1) An ESL Natural Language Processor / Formal Logic & Reasoning Engine  
   
 SAMPLE 1   
 
@@ -113,7 +113,8 @@ Notice however that the node is not collapsed any further!
 This is to prevent non-determinism (NFA loops)  
 Operators are never used to associate nodes.  
 
-Best strategy for theorem-proving: 
+Best strategy for theorem-proving:  
+  
         break theorems into proofing steps  
         migrate steps to modules then verify modules  
         After using Euclid Reasoner to generate modules which  
