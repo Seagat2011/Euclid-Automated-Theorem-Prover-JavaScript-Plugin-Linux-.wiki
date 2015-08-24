@@ -37,7 +37,7 @@ SAMPLE 2
     x times 0 = 0
     x over 0 = undefined
     0 over x = 0
-    sum from { i = 1 } to { N } x_{i minus 1} times x_i = x raised N
+    sum from { i = 1 } to { N } x _ { i minus 1 } times x _ i = x raised N
 
     %--------------------------------------------------------------------------
     a times b = c
@@ -79,7 +79,7 @@ In the future Euclid will..
                     51 GB AVAILABLE SPACE  
                     16 GB RAM  
   
-HOW EUCLID WORKS (HOW EUCLID BUILDS ITS INTERNAL ASSOCIATIONS..
+HOW EUCLID WORKS (HOW EUCLID BUILDS INTERNAL ASSOCIATIONS..
 
     Euclid maps to a network topology ontology
 
