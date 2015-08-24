@@ -13,7 +13,7 @@ SAMPLE 2
 
     I have 5 dogs.      
     3 dogs are sick.   
-    how many dogs are not sick ?  
+    How many dogs are not sick ?  
 
 SAMPLE 3 
   
