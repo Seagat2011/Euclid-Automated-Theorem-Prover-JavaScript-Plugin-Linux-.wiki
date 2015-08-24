@@ -74,7 +74,7 @@ In the future Euclid will..
             - Food recipe creation (Analyze and meet req's for taste,color,texture)  
             - Verify output of Regular-Expressions   
             - Demonstrate $1M Clay Math prize proofs using automated theorem-proving  
-            - Download the full version  
+            - Downloadable full version  
                 SYSTEM REQ  
                     51 GB AVAILABLE SPACE  
                     16 GB RAM  
