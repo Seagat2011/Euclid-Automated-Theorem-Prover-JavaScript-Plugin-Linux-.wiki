@@ -1,6 +1,6 @@
 Welcome to the Euclid-Automated-Theorem-Prover-JavaScript-Plugin- wiki!
 
-#EUCLID AUTOMATED THEOREM PROVER
+EUCLID AUTOMATED THEOREM PROVER
 
 Euclid is separated into two (2) tools:
 (1) A Natural Language Processor / Formal Logic & Reasoning Engine
@@ -70,7 +70,7 @@ In the future Euclid will..
                     51 GB AVAILABLE SPACE
                     16 GB RAM
 
-#HOW EUCLID WORKS (HOW EUCLID BUILDS ITS INTERNAL ASSOCIATIONS..
+HOW EUCLID WORKS (HOW EUCLID BUILDS ITS INTERNAL ASSOCIATIONS..
 
     Euclid maps to a network topology ontology
 
