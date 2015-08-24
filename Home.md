@@ -115,10 +115,10 @@ Operators are never used to associate nodes.
 
 Best strategy for theorem-proving:  
   
-        break theorems into proofing steps  
-        migrate steps to modules then verify modules  
-        After using Euclid Reasoner to generate modules which  
-            guarantee coverage, then  
-        Euclid Logic can be used to mathematically solve the modules  
+        Break theorems into proofing steps  
+        Migrate proofing steps into modules then verify modules  
+        After using Euclid Logic to generate modules which  
+            guarantee semantic coverage, then  
+        Euclid Formula can be used to rigorously, mathematically solve the modules  
   
 Updates will be posted here.  
