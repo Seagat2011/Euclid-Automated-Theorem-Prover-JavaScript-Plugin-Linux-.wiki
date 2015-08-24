@@ -116,8 +116,8 @@ Operators are never used to associate nodes.
 Best strategy for theorem-proving:  
   
         Break theorems into proofing steps  
-        Migrate proofing steps into modules then verify modules  
-        After using Euclid Logic to generate modules which  
+        Migrate proofing steps into modules 
+        After using Euclid Logic to verify modules which  
             guarantee semantic coverage, then  
         Euclid Formula can be used to rigorously, mathematically solve the modules  
   
