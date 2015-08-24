@@ -1,3 +1,107 @@
 Welcome to the Euclid-Automated-Theorem-Prover-JavaScript-Plugin- wiki!
 
+#EUCLID AUTOMATED THEOREM PROVER
+
+Euclid is separated into two (2) tools:
+(1) A Natural Language Processor / Formal Logic & Reasoning Engine
+
+SAMPLE
+
+I am an engineer.
+Paul is an engineer.
+Who is an engineer ?
+
+(2) A Symbol editor and axiom-supported prover (extensible)
+
+SAMPLE 1
+
+Prove { a + b + c = d }
+x = a
+x + y + z = a
+x + y + z + b + c = d
+
+
+SAMPLE 2
+
+Prove { k times { 1 over b } = 1 }
+x over x = 1
+x times 0 = 0
+x over 0 = undefined
+0 over x = 0
+sum from { i = 1 } to { N } x_{i minus 1} times x_i = x raised N
+
+%--------------------------------------------------------------------------
+a times b = c
+h times b = j
+j times { 1 over h } = k
+f of x = { 1 } over { sigma sqrt { 2 pi } } e ^ - { { ( x - mu ) ^ 2 } over { 2 sigma ^ 2 } } 
+newline 
+newline
+C = pi cdot d = 2 cdot pi cdot r
+newline 
+newline
+f of x = sum from { i = 0 } to { infinity } { { f raised { ( i ) } ( 0 ) } over { i ! } x raised i }
+newline 
+newline
+left [ matrix { 1 # 2 ## 3 # 4 } right ]
+
+..these two (2) tools are the minimum requirements for documenting a state-of-the-art original proof.
+
+In the future Euclid will..
+            - retrieve dictionary definitions by word-entry or use wildcards (RegularExpressions) 
+                If you dont use Capitalization or punctuation Euclid assumes you're looking for a definition
+                Euclid also accepts regular-expression and can match multiple words and retrieve their
+                definitions ([Gg]eorge\s*[Ww]ashington)
+            - Euclid works offline!
+            - homework problems
+            - solve riddles
+            - math proofs (Fermat's Last Theorem)
+            - formal reasoning
+            - (automated) theorem proving
+            - courtroom prep (Best way to present case before a judge)
+            - parse legal documents
+            - summarize articles (Q&A)
+            - Patent Examination (Summary & Verification)
+            - Food recipe creation (Analyze and meet req's for taste,color,texture)
+            - Verify output of Regular-Expressions 
+            - Demonstrate $1M Clay Math prize proofs using automated theorem-proving
+            - Download the full version!
+                SYSTEM REQ
+                    51 GB AVAILABLE SPACE
+                    16 GB RAM
+
+#HOW EUCLID WORKS (HOW EUCLID BUILDS ITS INTERNAL ASSOCIATIONS..
+
+    Euclid maps to a network topology ontology
+
+        Example
+
+            Prove { x times b = c }
+            x = a
+            a times b = c
+            
+                INTERNAL REPRESENTATION
+                
+                a times b = c
+                            
+                x times b = c
+                .
+                .
+                a times b = \
+                             c
+                x times b = /
+                .
+                .
+                a times \
+                         b = c
+                x times /
+                
+                Euclid uses axioms that you provide to build an internal representation, or network,
+                (a connected DiGraph) and iff Euclid can then traverse from x to c, 
+                the theorem is proved.
+                
+                Notice however that the node is not collapsed any further!
+                This is to prevent non-determinism (NFA loops)
+                Operators are never used to build nodes.
+
 Updates will be posted here.
