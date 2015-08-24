@@ -1,7 +1,5 @@
 Welcome to the Euclid-Automated-Theorem-Prover-JavaScript-Plugin- wiki!  
 
-EUCLID AUTOMATED THEOREM PROVER  
-
 Euclid is separated into two (2) tools:  
 (1) A Natural Language Processor / Formal Logic & Reasoning Engine  
   
@@ -52,7 +50,7 @@ In the future Euclid will..
                 If you dont use Capitalization or punctuation Euclid assumes you're looking for a definition  
                 Euclid also accepts regular-expression and can match multiple words and retrieve their  
                 definitions ([Gg]eorge\s*[Ww]ashington)  
-            - Euclid works offline!  
+            - Euclid works offline   
             - homework problems  
             - solve riddles  
             - math proofs (Fermat's Last Theorem)  
@@ -65,7 +63,7 @@ In the future Euclid will..
             - Food recipe creation (Analyze and meet req's for taste,color,texture)  
             - Verify output of Regular-Expressions   
             - Demonstrate $1M Clay Math prize proofs using automated theorem-proving  
-            - Download the full version!  
+            - Download the full version  
                 SYSTEM REQ  
                     51 GB AVAILABLE SPACE  
                     16 GB RAM  
