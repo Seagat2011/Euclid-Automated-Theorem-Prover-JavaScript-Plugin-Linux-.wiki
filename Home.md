@@ -58,7 +58,7 @@ SAMPLE 2
   
 In the future Euclid will..  
             - retrieve dictionary definitions by word-entry or use wildcards (RegularExpressions)  
-                If you dont use Capitalization or punctuation Euclid assumes you're looking for a definition  
+                If not Capitalization or punctuation Euclid assumes you're looking for a definition  
                 Euclid also accepts regular-expression and can match multiple words and retrieve their  
                 definitions ([Gg]eorge\s*[Ww]ashington)  
             - Euclid works offline   
