@@ -105,12 +105,12 @@ HOW EUCLID WORKS (HOW EUCLID BUILDS ITS INTERNAL ASSOCIATIONS..
                          b = c
                 x times /
                 
-                Euclid uses axioms that you provide to build an internal representation, or network,  
-                (a connected DiGraph) and iff Euclid can then traverse from x to c,   
-                the theorem is proved.  
-                
-                Notice however that the node is not collapsed any further!  
-                This is to prevent non-determinism (NFA loops)  
-                Operators are never used to build nodes.  
+Euclid uses axioms that you provide to build an internal representation, or network,   
+(a connected DiGraph) and iff Euclid can then traverse from x to c,    
+the theorem is proved.   
+                 
+Notice however that the node is not collapsed any further!  
+This is to prevent non-determinism (NFA loops)  
+Operators are never used to build nodes.  
   
 Updates will be posted here.  
