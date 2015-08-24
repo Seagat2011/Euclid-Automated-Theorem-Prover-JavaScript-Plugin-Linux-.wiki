@@ -3,12 +3,23 @@ Welcome to the Euclid-Automated-Theorem-Prover-JavaScript-Plugin- wiki!
 Euclid is separated into two (2) tools:  
 (1) A Natural Language Processor / Formal Logic & Reasoning Engine  
   
-SAMPLE  
+SAMPLE 1   
 
     I am an engineer.  
     Paul is an engineer.  
     Who is an engineer ?  
 
+SAMPLE 2  
+
+    I have 5 dogs.      
+    3 dogs are sick.   
+    how many dogs are not sick ?  
+
+SAMPLE 3 
+  
+    An engineer is an individual whom applies the discipline of math and science in his daily work.  
+    what is an engineer ?   
+    
 (2) A Symbol editor and axiom-supported prover (extensible)  
 
 SAMPLE 1  
