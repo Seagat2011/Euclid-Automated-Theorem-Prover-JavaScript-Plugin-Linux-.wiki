@@ -5,9 +5,9 @@ Euclid is separated into two (2) tools:
   
 SAMPLE  
 
-I am an engineer.  
-Paul is an engineer.  
-Who is an engineer ?  
+    I am an engineer.  
+    Paul is an engineer.  
+    Who is an engineer ?  
 
 (2) A Symbol editor and axiom-supported prover (extensible)  
 
