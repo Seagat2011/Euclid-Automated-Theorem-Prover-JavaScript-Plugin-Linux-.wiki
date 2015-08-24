@@ -111,6 +111,6 @@ the theorem is proved.
                  
 Notice however that the node is not collapsed any further!  
 This is to prevent non-determinism (NFA loops)  
-Operators are never used to build nodes.  
+Operators are never used to associate nodes.  
   
 Updates will be posted here.  
