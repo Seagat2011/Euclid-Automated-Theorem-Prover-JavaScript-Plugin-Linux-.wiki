@@ -2,7 +2,7 @@ Welcome to the Euclid-Automated-Theorem-Prover-JavaScript-Plugin- wiki!
 
 Euclid is separated into two ( 2 ) tools:  
   
-( 1 ) An ESL Natural Language Processor / Formal Logic & Reasoning Engine  
+( 1 ) An ESL Natural Language Processor, Formal Logic & Reasoning Engine  
   
 SAMPLE 1   
 
