@@ -19,8 +19,14 @@ SAMPLE 2
 SAMPLE 3 
   
     An engineer is an individual whom applies the discipline of math and science in his daily work.  
-    what is an engineer ?   
-    
+    what is an engineer ?    
+
+SAMPLE 4 ( Perform dictionary lookup )  
+
+    george washington, apple, car 
+
+..and..  
+      
 ( 2 ) A Symbol editor and axiom-supported prover (extensible)  
 
 SAMPLE 1  
