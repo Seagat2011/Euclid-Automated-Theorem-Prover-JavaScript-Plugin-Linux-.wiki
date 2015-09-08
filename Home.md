@@ -88,7 +88,7 @@ In the future Euclid will..
   
 HOW EUCLID WORKS (HOW EUCLID BUILDS INTERNAL ASSOCIATIONS..
 
-    Euclid maps axioms to a network topology 
+    Euclid maps axioms onto a network topology 
 
         Example
 
