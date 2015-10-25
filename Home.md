@@ -133,3 +133,5 @@ Best strategy for theorem-proving:
         Euclid Formula can be used to rigorously, mathematically solve the modules  
   
 Updates will be posted here.  
+
+<a href=https://github.com/Seagat2011/Euclid-Automated-Theorem-Prover-JavaScript-Plugin-/archive/master.zip>DOWNLOAD ZIP</a>
