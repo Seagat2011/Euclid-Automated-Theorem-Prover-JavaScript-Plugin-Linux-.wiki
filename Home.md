@@ -99,9 +99,9 @@ HOW EUCLID WORKS (HOW EUCLID BUILDS INTERNAL ASSOCIATIONS..
                 INTERNAL REPRESENTATION
                 
                 a
-                  \                 (00)
-                  /
-                x
+                |                   (00)
+                x 
+                
 
                 a times b           (01)
                          \
@@ -109,11 +109,13 @@ HOW EUCLID WORKS (HOW EUCLID BUILDS INTERNAL ASSOCIATIONS..
                        c
                 .
                 .
+                x
+                |
                 a
                   \
                    times b         (00+01)
-                  /       \
-                x         /
+                          \
+                          /
                          c 
                 
 Euclid uses axioms that you provide to build an internal representation, or network,   
