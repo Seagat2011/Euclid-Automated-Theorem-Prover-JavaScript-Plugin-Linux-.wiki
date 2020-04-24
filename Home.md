@@ -30,21 +30,21 @@ SAMPLE 4 ( Perform dictionary lookup )
 ( 2 ) A Symbol editor and axiom-supported prover (extensible)  
 
 SAMPLE 1  
-
-    Prove { a + b + c = d }
+    
     x = a
     x + y + z = a
     x + y + z + b + c = d
+    Prove a + b + c = d
 
 
 SAMPLE 2  
-
-    Prove { k times { 1 over b } = 1 }
+    
     x over x = 1
     x times 0 = 0
     x over 0 = undefined
     0 over x = 0
     sum from { i = 1 } to { N } x _ { i minus 1 } times x _ i = x raised N
+    Prove { k times { 1 over b } = 1 }
 
     %--------------------------------------------------------------------------
     a times b = c
